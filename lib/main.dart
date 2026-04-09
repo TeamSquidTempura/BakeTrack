@@ -39,7 +39,7 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("BakeSale"),
+        title: const Text("BakeTrack"),
       ),
 
       drawer: Drawer(
